@@ -100,7 +100,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/whatever.png" align="right" width="190" alt="WhatEver portrait">
+<img src="assets/avatars/whatever-circle.png" align="right" width="190" alt="WhatEver portrait">
 
 <sub>FILE 004 · THE BINARY BREAKER</sub>
 <h2>Wh@tEver</h2>
