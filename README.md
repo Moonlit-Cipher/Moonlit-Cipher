@@ -1,14 +1,14 @@
 <p><img src="assets/Banner.png" width="100%" alt="MoonlitCipher — The Nocturne Order"></p>
 
-# MOONLITCIPHER
-
-### THE NOCTURNE ORDER
-
-**BEYOND THE VISIBLE. BEYOND THE KNOWN.**
-
-`INDEPENDENT CTF COLLECTIVE` / `08 MEMBERS` / `ONE PURSUIT`
-
-[01 — THE ORDER](#the-order) / [02 — HEADQUARTERS](#hq) / [03 — MEMBERS](#archive) / [04 — ARSENAL](#arsenal) / [05 — MISSIONS](#missions) / [06 — THE FORGE](#forge) / [07 — CONTACT](#the-transmission)
+<div align="center">
+<h1>MOONLITCIPHER</h1>
+<h3>THE NOCTURNE ORDER</h3>
+<p><b>BEYOND THE VISIBLE. BEYOND THE KNOWN.</b></p>
+<p><code>INDEPENDENT CTF COLLECTIVE</code>&nbsp;&nbsp;&nbsp;<code>08 MEMBERS</code>&nbsp;&nbsp;&nbsp;<code>ONE PURSUIT</code></p>
+<br>
+<p><a href="#the-order">01 ORDER</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#hq">02 HEADQUARTERS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#archive">03 MEMBERS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#arsenal">04 ARSENAL</a></p>
+<p><a href="#missions">05 MISSIONS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#forge">06 FORGE</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#the-transmission">07 CONTACT</a></p>
+</div>
 
 ---
 
@@ -20,23 +20,18 @@
 <tr>
 <td width="58%" valign="top">
 
-The digital world is an endless territory of hidden mechanisms, forgotten traces, encrypted messages, and systems waiting to be understood.
+### It started with one question: <em>“what’s hiding in there?”</em>
 
-Some seek answers.
+We never grew out of asking it. A strange file, a stubborn cipher, a server that answers a little too politely: someone in this squad will poke it, and soon the rest of us are crowding around.
 
-Some seek challenges.
+We aren’t a polished knightly order. We’re closer to a rowdy guild of misfits: different habits, different obsessions, and a loud refusal to leave a teammate stuck.
 
-Others simply cannot leave a mystery unexplored.
+**Forensics, ciphers, the web, binaries, open-source trails and odd puzzles:** whatever the challenge, somebody here is curious enough to take the first swing.
 
-**MoonlitCipher** is where those minds come together.
+> **Eight minds. Eight stories. One squad.**<br>
+> Two years of challenges, discoveries, and growth.
 
-We are an independent Capture The Flag collective built around technical curiosity, experimentation, unconventional thinking, and collaboration.
-
-Our members have different personalities, different strengths, and different approaches to solving problems. We do not follow a single path. We bring our perspectives together and turn individual discoveries into collective knowledge.
-
-We investigate what is hidden, question what is assumed, and learn from every challenge we encounter.
-
-**DIFFERENT BY NATURE. UNITED BY THE UNKNOWN.**
+**We are MoonlitCipher: different by nature, united by the unknown.**
 
 </td>
 <td width="42%" valign="middle">
@@ -50,14 +45,19 @@ We investigate what is hidden, question what is assumed, and learn from every ch
 
 <img src="assets/Moonlitcipher.png" align="right" width="260" alt="Wolf and crescent insignia">
 
-## Past the gate
+## Welcome to the loudest quiet place under the moon
 
-Imagine a hall lit only by the moon. On one desk, a disk image waits to give up its story. Across the room, someone argues with a cipher, and someone else is very sure the binary will crash on the next try.
+Here the night shift never really ends. A disk image is spilling its secrets on one desk, a cipher is being argued with on another, and someone has just said *“wait, try this”* for the fifth time.
 
-This is our headquarters: **eight minds, founded as a squad in 2024**, each with a corner of their own and nobody left alone with a hard problem.
+Nobody arrives finished. We bring what we’re curious about, borrow what we lack, and leave a little sharper.
 
-<sub>THE REGISTRY</sub><br>
-<b>The Nocturne Order</b> · MoonlitCipher · Independent CTF Collective
+<sub>THE REGISTRY</sub>
+
+◈ **Name:** The Nocturne Order<br>
+◈ **Banner:** MoonlitCipher<br>
+◈ **Founded:** 2024<br>
+◈ **Roster:** 08 minds<br>
+◈ **House rule:** nobody fights a challenge alone
 
 <br clear="all">
 
@@ -163,17 +163,18 @@ This is our headquarters: **eight minds, founded as a squad in 2024**, each with
 <a name="arsenal"></a>
 <img src="assets/sections/arsenal.svg" width="100%" alt="04 THE ARSENAL">
 
-### 🜂 The Hidden Word
-**Cipher Arts** (Cryptography) breaks concealed messages. **Sight Beyond** (OSINT) connects what the world left in plain view.
-
-<h3 align="right">⚔ The Breach</h3>
-<p align="right"><b>Domain Breach</b> (Web) tests the outer walls. <b>Contract Anomaly</b> (Web3) audits the oaths written on-chain.<br><b>Core Break</b> (Binary Exploitation) goes for the foundations.</p>
-
-### ☾ The Recovery
-**Echo Tracing** (Digital Forensics) reads what was left behind. **Arcane Reconstruction** (Reverse Engineering) rebuilds how a thing works. **Iron Pulse** (ICS) listens to industrial machines.
-
-<h3 align="right">✦ The Unclassified</h3>
-<p align="right">Steganography, strange puzzles, and everything that refuses a name.</p>
+<table align="center">
+<tr><th>ART</th><th>DISCIPLINE</th><th>THE MOVE</th></tr>
+<tr><td><b>🜂 Cipher Arts</b></td><td>Cryptography</td><td><em>Break concealed messages</em></td></tr>
+<tr><td><b>⚔ Domain Breach</b></td><td>Web Exploitation</td><td><em>Test the outer walls</em></td></tr>
+<tr><td><b>⛓ Contract Anomaly</b></td><td>Web3</td><td><em>Audit on-chain oaths</em></td></tr>
+<tr><td><b>💥 Core Break</b></td><td>Binary Exploitation</td><td><em>Strike the foundations</em></td></tr>
+<tr><td><b>🔧 Arcane Reconstruction</b></td><td>Reverse Engineering</td><td><em>Rebuild how a thing works</em></td></tr>
+<tr><td><b>🔍 Echo Tracing</b></td><td>Digital Forensics</td><td><em>Read what was left behind</em></td></tr>
+<tr><td><b>⚙ Iron Pulse</b></td><td>ICS</td><td><em>Listen to industrial machines</em></td></tr>
+<tr><td><b>👁 Sight Beyond</b></td><td>OSINT</td><td><em>Connect public clues</em></td></tr>
+<tr><td><b>✦ Unclassified Arts</b></td><td>Miscellaneous</td><td><em>Face whatever refuses a name</em></td></tr>
+</table>
 
 <a name="missions"></a>
 <img src="assets/sections/missions.svg" width="100%" alt="05 MISSION BOARD">
