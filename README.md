@@ -163,6 +163,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <a name="arsenal"></a>
 <img src="assets/sections/arsenal.svg" width="100%" alt="04 THE ARSENAL">
 
+<div align="center">
 <p align="center"><em>Nobody here masters everything. Together, we have somewhere to start.</em></p>
 
 <table>
@@ -182,6 +183,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <td width="33%" valign="top" align="center"><p><img src="assets/icons/misc.svg" width="56" alt=""></p><b>Unclassified Arts</b><br><sub>Miscellaneous</sub><br><br><em>“If it is weird, it is ours.”</em></td>
 </tr>
 </table>
+</div>
 
 <a name="missions"></a>
 <img src="assets/sections/missions.svg" width="100%" alt="05 MISSION BOARD">
@@ -261,14 +263,11 @@ Perhaps our paths are simply meant to cross.
 
 ---
 
-# MOONLITCIPHER
-
-### THE NOCTURNE ORDER
-
-**EIGHT MINDS. EIGHT STORIES. ONE SQUAD.**
-
-*Different by nature. United by the unknown.*
-
-# BEYOND THE VISIBLE. BEYOND THE KNOWN.
-
-`END OF TRANSMISSION`
+<div align="center">
+<h1>MOONLITCIPHER</h1>
+<h3>THE NOCTURNE ORDER</h3>
+<p><b>EIGHT MINDS. EIGHT STORIES. ONE SQUAD.</b></p>
+<p><em>Different by nature. United by the unknown.</em></p>
+<h1>BEYOND THE VISIBLE. BEYOND THE KNOWN.</h1>
+<p><code>END OF TRANSMISSION</code></p>
+</div>
