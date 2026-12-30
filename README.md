@@ -14,9 +14,7 @@
 
 <a name="the-order"></a>
 
-# 01 / THE ORDER
-
-**A DIFFERENT KIND OF COLLECTIVE.**
+<img src="assets/sections/order.svg" width="100%" alt="01 THE ORDER">
 
 <table>
 <tr>
@@ -213,9 +211,7 @@ Share the win, the dead end and the strange thing you found at 2 a.m.
 
 <a name="the-transmission"></a>
 
-# 07 / THE TRANSMISSION
-
-### THE CHANNEL REMAINS OPEN.
+<img src="assets/sections/transmission.svg" width="100%" alt="07 THE TRANSMISSION">
 
 <table>
 <tr>
