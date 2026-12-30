@@ -103,7 +103,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <img src="assets/avatars/whatever.svg" align="right" width="190" alt="WhatEver portrait">
 
 <sub>FILE 004 · THE BINARY BREAKER</sub>
-<h2>WhatEver</h2>
+<h2>Wh@tEver</h2>
 <b>Asuwath Kumaresh V</b> · CTF Member<br>
 <code>03 YR CTF</code> <code>Binary Exploitation · Reverse Engineering</code>
 
