@@ -66,7 +66,7 @@ This is our headquarters: **eight minds, founded as a squad in 2024**, each with
 <a name="archive"></a>
 <img src="assets/sections/archive.svg" width="100%" alt="03 CHARACTER ARCHIVE">
 
-<img src="assets/avatars/tracehanami.png" align="left" width="190" alt="TraceHanami portrait">
+<img src="assets/avatars/tracehanami-circle.png" align="left" width="190" alt="TraceHanami portrait">
 
 <sub>FILE 001 · THE SHADOW STRATEGIST</sub>
 <h2>TraceHanami</h2>
@@ -114,7 +114,7 @@ This is our headquarters: **eight minds, founded as a squad in 2024**, each with
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/blackfairy.png" align="left" width="190" alt="BlackFairy portrait">
+<img src="assets/avatars/blackfairy-circle.png" align="left" width="190" alt="BlackFairy portrait">
 
 <sub>FILE 005 · THE CRYPTIC SEER</sub>
 <h2>BlackFairy</h2>
@@ -138,7 +138,7 @@ This is our headquarters: **eight minds, founded as a squad in 2024**, each with
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/stark.png" align="left" width="190" alt="STARK portrait">
+<img src="assets/avatars/stark-circle.png" align="left" width="190" alt="STARK portrait">
 
 <sub>FILE 007 · THE EVIDENCE KEEPER</sub>
 <h2>STARK</h2>
