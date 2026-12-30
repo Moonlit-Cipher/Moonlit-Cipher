@@ -6,8 +6,8 @@
 <p><b>BEYOND THE VISIBLE. BEYOND THE KNOWN.</b></p>
 <p><code>INDEPENDENT CTF COLLECTIVE</code>&nbsp;&nbsp;&nbsp;<code>08 MEMBERS</code>&nbsp;&nbsp;&nbsp;<code>ONE PURSUIT</code></p>
 <br>
-<p><a href="#the-order">01 ORDER</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#hq">02 HEADQUARTERS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#archive">03 MEMBERS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#arsenal">04 ARSENAL</a></p>
-<p><a href="#missions">05 MISSIONS</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#forge">06 FORGE</a>&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;<a href="#the-transmission">07 CONTACT</a></p>
+<p><a href="#the-order">01 ORDER</a>&nbsp;&nbsp;&nbsp;<img src="assets/icons/misc.svg" width="14" alt="">&nbsp;&nbsp;&nbsp;<a href="#hq">02 HEADQUARTERS</a>&nbsp;&nbsp;&nbsp;<img src="assets/icons/misc.svg" width="14" alt="">&nbsp;&nbsp;&nbsp;<a href="#archive">03 MEMBERS</a>&nbsp;&nbsp;&nbsp;<img src="assets/icons/misc.svg" width="14" alt="">&nbsp;&nbsp;&nbsp;<a href="#arsenal">04 ARSENAL</a></p>
+<p><a href="#missions">05 MISSIONS</a>&nbsp;&nbsp;&nbsp;<img src="assets/icons/misc.svg" width="14" alt="">&nbsp;&nbsp;&nbsp;<a href="#forge">06 FORGE</a>&nbsp;&nbsp;&nbsp;<img src="assets/icons/misc.svg" width="14" alt="">&nbsp;&nbsp;&nbsp;<a href="#the-transmission">07 CONTACT</a></p>
 </div>
 
 ---
@@ -53,11 +53,11 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 
 <sub>THE REGISTRY</sub>
 
-◈ **Name:** The Nocturne Order<br>
-◈ **Banner:** MoonlitCipher<br>
-◈ **Founded:** 2024<br>
-◈ **Roster:** 08 minds<br>
-◈ **House rule:** nobody fights a challenge alone
+<img src="assets/icons/misc.svg" width="16" alt=""> **Name:** The Nocturne Order<br>
+<img src="assets/icons/misc.svg" width="16" alt=""> **Banner:** MoonlitCipher<br>
+<img src="assets/icons/misc.svg" width="16" alt=""> **Founded:** 2024<br>
+<img src="assets/icons/misc.svg" width="16" alt=""> **Roster:** 08 minds<br>
+<img src="assets/icons/misc.svg" width="16" alt=""> **House rule:** nobody fights a challenge alone
 
 <br clear="all">
 
@@ -167,26 +167,26 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center"><h3>🜂</h3><b>Cipher Arts</b><br><sub>Cryptography</sub><br><br><em>“Every lock was built by someone.”</em></td>
-<td width="33%" valign="top" align="center"><h3>⚔</h3><b>Domain Breach</b><br><sub>Web Exploitation</sub><br><br><em>“Knock, then check the windows.”</em></td>
-<td width="33%" valign="top" align="center"><h3>⛓</h3><b>Contract Anomaly</b><br><sub>Web3</sub><br><br><em>“Read the fine print on-chain.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/cipher.svg" width="56" alt=""></p><b>Cipher Arts</b><br><sub>Cryptography</sub><br><br><em>“Every lock was built by someone.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/web.svg" width="56" alt=""></p><b>Domain Breach</b><br><sub>Web Exploitation</sub><br><br><em>“Knock, then check the windows.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/web3.svg" width="56" alt=""></p><b>Contract Anomaly</b><br><sub>Web3</sub><br><br><em>“Read the fine print on-chain.”</em></td>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><h3>💥</h3><b>Core Break</b><br><sub>Binary Exploitation</sub><br><br><em>“A crash is only the beginning.”</em></td>
-<td width="33%" valign="top" align="center"><h3>🔧</h3><b>Arcane Reconstruction</b><br><sub>Reverse Engineering</sub><br><br><em>“No source? No problem.”</em></td>
-<td width="33%" valign="top" align="center"><h3>🔍</h3><b>Echo Tracing</b><br><sub>Digital Forensics</sub><br><br><em>“Deleted is not always gone.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/binary.svg" width="56" alt=""></p><b>Core Break</b><br><sub>Binary Exploitation</sub><br><br><em>“A crash is only the beginning.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/reverse.svg" width="56" alt=""></p><b>Arcane Reconstruction</b><br><sub>Reverse Engineering</sub><br><br><em>“No source? No problem.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/forensics.svg" width="56" alt=""></p><b>Echo Tracing</b><br><sub>Digital Forensics</sub><br><br><em>“Deleted is not always gone.”</em></td>
 </tr>
 <tr>
-<td width="33%" valign="top" align="center"><h3>⚙</h3><b>Iron Pulse</b><br><sub>Industrial Control Systems</sub><br><br><em>“Listen to the machines.”</em></td>
-<td width="33%" valign="top" align="center"><h3>👁</h3><b>Sight Beyond</b><br><sub>OSINT</sub><br><br><em>“Small clues, long trails.”</em></td>
-<td width="33%" valign="top" align="center"><h3>✦</h3><b>Unclassified Arts</b><br><sub>Miscellaneous</sub><br><br><em>“If it is weird, it is ours.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/ics.svg" width="56" alt=""></p><b>Iron Pulse</b><br><sub>Industrial Control Systems</sub><br><br><em>“Listen to the machines.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/osint.svg" width="56" alt=""></p><b>Sight Beyond</b><br><sub>OSINT</sub><br><br><em>“Small clues, long trails.”</em></td>
+<td width="33%" valign="top" align="center"><p><img src="assets/icons/misc.svg" width="56" alt=""></p><b>Unclassified Arts</b><br><sub>Miscellaneous</sub><br><br><em>“If it is weird, it is ours.”</em></td>
 </tr>
 </table>
 
 <a name="missions"></a>
 <img src="assets/sections/missions.svg" width="100%" alt="05 MISSION BOARD">
 
-<h3>📜 The quest board is open</h3>
+<h3><img src="assets/icons/quest.svg" width="32" alt=""> The quest board is open</h3>
 
 <p>Take a contract. Call for backup. Bring back what you learned.</p>
 
@@ -208,16 +208,16 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 
 <p align="center">A dead end at midnight. A hint from across the table.<br>One small “got it!” that wakes the whole hall.</p>
 
-#### 🔥 Spark
+#### <img src="assets/icons/spark.svg" width="28" alt=""> Spark
 > Ask the question, even if it sounds strange.
 
-#### 🔨 Strike
+#### <img src="assets/icons/strike.svg" width="28" alt=""> Strike
 > Try it. Break it in the lab. Try it another way.
 
-#### 🌙 Temper
+#### <img src="assets/icons/temper.svg" width="28" alt=""> Temper
 > Write down what failed. Tomorrow it may be the clue.
 
-#### ⚔ Bond
+#### <img src="assets/icons/bond.svg" width="28" alt=""> Bond
 > No solve is too small to cheer, and no teammate is left stuck.
 
 <p align="center"><b>Come curious. Stay stubborn. Leave nobody behind.</b></p>
