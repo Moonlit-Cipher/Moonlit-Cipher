@@ -163,52 +163,64 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <a name="arsenal"></a>
 <img src="assets/sections/arsenal.svg" width="100%" alt="04 THE ARSENAL">
 
-<table align="center">
-<tr><th>ART</th><th>DISCIPLINE</th><th>THE MOVE</th></tr>
-<tr><td><b>🜂 Cipher Arts</b></td><td>Cryptography</td><td><em>Break concealed messages</em></td></tr>
-<tr><td><b>⚔ Domain Breach</b></td><td>Web Exploitation</td><td><em>Test the outer walls</em></td></tr>
-<tr><td><b>⛓ Contract Anomaly</b></td><td>Web3</td><td><em>Audit on-chain oaths</em></td></tr>
-<tr><td><b>💥 Core Break</b></td><td>Binary Exploitation</td><td><em>Strike the foundations</em></td></tr>
-<tr><td><b>🔧 Arcane Reconstruction</b></td><td>Reverse Engineering</td><td><em>Rebuild how a thing works</em></td></tr>
-<tr><td><b>🔍 Echo Tracing</b></td><td>Digital Forensics</td><td><em>Read what was left behind</em></td></tr>
-<tr><td><b>⚙ Iron Pulse</b></td><td>ICS</td><td><em>Listen to industrial machines</em></td></tr>
-<tr><td><b>👁 Sight Beyond</b></td><td>OSINT</td><td><em>Connect public clues</em></td></tr>
-<tr><td><b>✦ Unclassified Arts</b></td><td>Miscellaneous</td><td><em>Face whatever refuses a name</em></td></tr>
+<p align="center"><em>Nobody here masters everything. Together, we have somewhere to start.</em></p>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center"><h3>🜂</h3><b>Cipher Arts</b><br><sub>Cryptography</sub><br><br><em>“Every lock was built by someone.”</em></td>
+<td width="33%" valign="top" align="center"><h3>⚔</h3><b>Domain Breach</b><br><sub>Web Exploitation</sub><br><br><em>“Knock, then check the windows.”</em></td>
+<td width="33%" valign="top" align="center"><h3>⛓</h3><b>Contract Anomaly</b><br><sub>Web3</sub><br><br><em>“Read the fine print on-chain.”</em></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><h3>💥</h3><b>Core Break</b><br><sub>Binary Exploitation</sub><br><br><em>“A crash is only the beginning.”</em></td>
+<td width="33%" valign="top" align="center"><h3>🔧</h3><b>Arcane Reconstruction</b><br><sub>Reverse Engineering</sub><br><br><em>“No source? No problem.”</em></td>
+<td width="33%" valign="top" align="center"><h3>🔍</h3><b>Echo Tracing</b><br><sub>Digital Forensics</sub><br><br><em>“Deleted is not always gone.”</em></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><h3>⚙</h3><b>Iron Pulse</b><br><sub>Industrial Control Systems</sub><br><br><em>“Listen to the machines.”</em></td>
+<td width="33%" valign="top" align="center"><h3>👁</h3><b>Sight Beyond</b><br><sub>OSINT</sub><br><br><em>“Small clues, long trails.”</em></td>
+<td width="33%" valign="top" align="center"><h3>✦</h3><b>Unclassified Arts</b><br><sub>Miscellaneous</sub><br><br><em>“If it is weird, it is ours.”</em></td>
+</tr>
 </table>
 
 <a name="missions"></a>
 <img src="assets/sections/missions.svg" width="100%" alt="05 MISSION BOARD">
 
-## ◆ THE HUNT
-`ACTIVE DIRECTIVE` Enter Capture The Flag competitions and put our arts to the test.
+<h3>📜 The quest board is open</h3>
 
-> **The Unknown** — research unfamiliar technology.<br>
-> **The Breach** — study how systems fail, in controlled environments.
+<p>Take a contract. Call for backup. Bring back what you learned.</p>
 
-### The Record
-Write-ups, research notes, tools and projects. An incomplete mission is still a source of knowledge.
+<table>
+<tr><th>NO.</th><th>QUEST</th><th>THE CONTRACT</th><th>THE REWARD</th></tr>
+<tr><td align="center"><b>I</b></td><td><b>The Hunt</b></td><td>Enter CTF arenas and take on the clock together.</td><td><em>Flags, and a better question</em></td></tr>
+<tr><td align="center"><b>II</b></td><td><b>The Unknown</b></td><td>Pick something none of us understands and take it apart.</td><td><em>Research notes</em></td></tr>
+<tr><td align="center"><b>III</b></td><td><b>The Breach</b></td><td>Study how systems fail, inside labs we are allowed to test.</td><td><em>Sharper instincts</em></td></tr>
+<tr><td align="center"><b>IV</b></td><td><b>The Record</b></td><td>Turn solves and dead ends into write-ups.</td><td><em>A library for the next hunter</em></td></tr>
+<tr><td align="center"><b>V</b></td><td><b>The Awakening</b></td><td>Teach one skill, learn another.</td><td><em>A stronger squad</em></td></tr>
+</table>
 
-### The Awakening
-Trade skills, train together, grow as a squad.
-
-<sub>FIELD REPORTS: only verified achievements and completed work are entered into the archive.</sub>
+<p><sub>Only verified results and completed work enter the archive.</sub></p>
 
 <a name="forge"></a>
 <img src="assets/sections/forge.svg" width="100%" alt="06 THE FORGE">
 
-<h2 align="right">No one explores alone.</h2>
-<p align="right">We are not the strongest at everything.<br>We are the ones who keep asking.</p>
+<h2 align="center">Skill is forged. So is a squad.</h2>
 
-### I. Question everything
-The first spark of every investigation.
+<p align="center">A dead end at midnight. A hint from across the table.<br>One small “got it!” that wakes the whole hall.</p>
 
-### II. Walk your own path
-Nobody has to think like the person beside them.
+#### 🔥 Spark
+> Ask the question, even if it sounds strange.
 
-### III. Come back to the table
-Share the win, the dead end and the strange thing you found at 2 a.m.
+#### 🔨 Strike
+> Try it. Break it in the lab. Try it another way.
 
-> **We are different minds under one moon.**
+#### 🌙 Temper
+> Write down what failed. Tomorrow it may be the clue.
+
+#### ⚔ Bond
+> No solve is too small to cheer, and no teammate is left stuck.
+
+<p align="center"><b>Come curious. Stay stubborn. Leave nobody behind.</b></p>
 
 <a name="the-transmission"></a>
 
