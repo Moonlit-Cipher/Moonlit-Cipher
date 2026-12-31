@@ -124,7 +124,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/cybernova.svg" align="right" width="190" alt="CyberNova portrait">
+<img src="assets/avatars/cybernova-circle.png" align="right" width="190" alt="CyberNova portrait">
 
 <sub>FILE 006 · THE WEB PATHFINDER</sub>
 <h2>CyberNova</h2>
