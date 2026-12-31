@@ -88,7 +88,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/zer0log0n.svg" align="left" width="190" alt="Zer0log0n portrait">
+<img src="assets/avatars/zer0log0n-circle.png" align="left" width="190" alt="Zer0log0n portrait">
 
 <sub>FILE 003 · THE SIGNAL SEEKER</sub>
 <h2>Zer0log0n</h2>
