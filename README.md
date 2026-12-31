@@ -76,7 +76,19 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/nova-circle.png" align="right" width="190" alt="Nov@ portrait">
+<img src="assets/avatars/zer0log0n-circle.png" align="right" width="190" alt="Zer0log0n portrait">
+
+<sub>FILE 003 · THE SIGNAL SEEKER</sub>
+<h2>Zer0log0n</h2>
+<b>Santhosh Kumar S</b> . Co-Founder . Vanguard Scout<br>
+<code>03 YR CTF</code> <code>Web · Web3 · OSINT</code> · <a href="https://github.com/santhoshdodo2721">GitHub ↗</a>
+
+<em>“Where others see a digital surface, the Signal Seeker searches for what lies underneath.”</em>
+
+<br clear="all">
+<hr>
+
+<img src="assets/avatars/nova-circle.png" align="left" width="190" alt="Nov@ portrait">
 
 <sub>FILE 002 · THE CIPHER WEAVER</sub>
 <h2>Nov@</h2>
@@ -85,17 +97,6 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 
 <em>“Every encrypted mystery is another thread waiting to be unravelled.”</em>
 
-<br clear="all">
-<hr>
-
-<img src="assets/avatars/zer0log0n-circle.png" align="left" width="190" alt="Zer0log0n portrait">
-
-<sub>FILE 003 · THE SIGNAL SEEKER</sub>
-<h2>Zer0log0n</h2>
-<b>Santhosh Kumar S</b> . Co-Founder . Vanguard Scout<br>
-<code>03 YR CTF</code> <code>Web · Web3 · OSINT</code> · <a href="https://github.com/santhoshdodo2721">GitHub ↗</a>
-
-<em>“Where others see a digital surface, the Signal Seeker searches for what lies underneath.”</em>
 
 <br clear="all">
 <hr>
