@@ -148,10 +148,10 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/dhars.svg" align="right" width="190" alt="dhars portrait">
+<img src="assets/avatars/hashira-circle.png" align="right" width="190" alt="dhars portrait">
 
 <sub>FILE 008 · THE PATTERN SEEKER</sub>
-<h2>dhars</h2>
+<h2>Hashira</h2>
 <b>Dharshini L</b> · Pattern Reader<br>
 <code>01 YR CTF</code> <code>Miscellaneous · Cryptography</code> · <a href="https://github.com/Dharshini1617">GitHub ↗</a>
 
