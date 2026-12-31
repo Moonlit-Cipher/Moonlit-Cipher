@@ -76,12 +76,12 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <br clear="all">
 <hr>
 
-<img src="assets/avatars/nova.svg" align="right" width="190" alt="Nov@ portrait">
+<img src="assets/avatars/nova-circle.png" align="right" width="190" alt="Nov@ portrait">
 
 <sub>FILE 002 · THE CIPHER WEAVER</sub>
 <h2>Nov@</h2>
 <b>Jerisha Flavio F</b> Keeper of Ciphers<br>
-<code>02 YR CTF</code> <code>Cryptography · Miscellaneous</code>
+<code>02 YR CTF</code> <code>Cryptography · Miscellaneous</code> · <a href="https://github.com/JERISHAFLAVIOJUSTIN">GitHub ↗</a>
 
 <em>“Every encrypted mystery is another thread waiting to be unravelled.”</em>
 
@@ -93,7 +93,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 003 · THE SIGNAL SEEKER</sub>
 <h2>Zer0log0n</h2>
 <b>Santhosh Kumar S</b> . Co-Founder . Vanguard Scout<br>
-<code>03 YR CTF</code> <code>Web · Web3 · OSINT</code>
+<code>03 YR CTF</code> <code>Web · Web3 · OSINT</code> · <a href="https://github.com/santhoshdodo2721">GitHub ↗</a>
 
 <em>“Where others see a digital surface, the Signal Seeker searches for what lies underneath.”</em>
 
@@ -105,7 +105,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 004 · THE BINARY BREAKER</sub>
 <h2>Wh@tEver</h2>
 <b>Asuwath Kumaresh V</b> · Siege Breaker<br>
-<code>03 YR CTF</code> <code>Binary Exploitation · Reverse Engineering</code>
+<code>03 YR CTF</code> <code>Binary Exploitation · Reverse Engineering</code> · <a href="https://github.com/asuwathkumaresh07-cyber">GitHub ↗</a>
 
 <em>“Boundaries are only interesting when someone tries to break them.”</em>
 
@@ -117,7 +117,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 005 · THE CRYPTIC SEER</sub>
 <h2>BlackFairy</h2>
 <b>Devi K</b> · Oracle of Secrets<br>
-<code>02 YR CTF</code> <code>Cryptography · OSINT · Miscellaneous</code>
+<code>02 YR CTF</code> <code>Cryptography · OSINT · Miscellaneous</code> · <a href="https://github.com/Devikrishnakumar">GitHub ↗</a>
 
 <em>“The smallest detail can reveal what an entire system tries to conceal.”</em>
 
@@ -129,7 +129,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 006 · THE WEB PATHFINDER</sub>
 <h2>CyberNova</h2>
 <b>Mantraa K</b> · Trail Runner<br>
-<code>01 YR CTF</code> <code>Web Exploitation · Miscellaneous</code>
+<code>01 YR CTF</code> <code>Web Exploitation · Miscellaneous</code> · <a href="https://github.com/mantraak">GitHub ↗</a>
 
 <em>“Every unexplored route is an invitation to discover something new.”</em>
 
@@ -141,7 +141,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 007 · THE EVIDENCE KEEPER</sub>
 <h2>STARK</h2>
 <b>Jeevith V</b> · Warden of Evidence<br>
-<code>01 YR CTF</code> <code>Digital Forensics · Cryptography</code>
+<code>01 YR CTF</code> <code>Digital Forensics · Cryptography</code> · <a href="https://github.com/jeevithviswanathan7882">GitHub ↗</a>
 
 <em>“Nothing disappears completely. Every trace leaves a possibility.”</em>
 
@@ -153,7 +153,7 @@ Nobody arrives finished. We bring what we’re curious about, borrow what we lac
 <sub>FILE 008 · THE PATTERN SEEKER</sub>
 <h2>dhars</h2>
 <b>Dharshini L</b> · Pattern Reader<br>
-<code>01 YR CTF</code> <code>Miscellaneous · Cryptography</code>
+<code>01 YR CTF</code> <code>Miscellaneous · Cryptography</code> · <a href="https://github.com/Dharshini1617">GitHub ↗</a>
 
 <em>“Behind every unusual pattern lies a question worth asking.”</em>
 
